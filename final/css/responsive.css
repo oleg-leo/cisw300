@@ -1,0 +1,437 @@
+/*--------------------------------------------------------------------- 
+File Name: responsive.css 
+---------------------------------------------------------------------*/
+
+@media (min-width: 1200px) and (max-width: 1342px) {}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .slider_main {
+       padding-top: 9%;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 15px 26px;
+    }
+    .relative h3 {
+        padding-bottom: 25px;
+    }
+    #carouselExampleIndicators .carousel-control-prev {
+        left: 3%;
+    }
+    .about {
+        padding: 90px 0;
+    }
+    #myCarousel a.carousel-control-prev {
+       left: 41%;
+    }
+    ul.fullink li {
+        padding: 0px 16px;
+    }
+    ul.social_icon li {
+    margin: 0 0px;
+    }
+    ul.social_icon li a {
+        width: 28px;
+        line-height: 28px;
+        height: 28px;
+    }
+    ul.social_icon li a i {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .slider_main {
+       padding-top: 14%;
+    }
+    .header {
+        padding: 27px 10px;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 7px 14px;
+        font-size: 16px;
+    }
+    ul.email li {
+        padding: 0px 15px;
+    }
+    .relative h3 {
+        padding-bottom: 25px;
+        padding-top: 29px;
+        font-size: 61px;
+        line-height: 75px;
+    }
+    #carouselExampleIndicators .carousel-control-prev {
+        left: 1%;
+    }
+    .class_box {
+        padding: 40px 20px 50px 20px;
+    }
+    .about {
+        padding: 90px 0;
+    }
+    .skating {
+        padding: 90px 0px 90px 0px;
+    }
+    .shop_img {
+        padding-left: 0px;
+    }
+    .test_box {
+        padding: 0 10px 40px 10px;
+    }
+    .white_bg {
+        margin: 0;
+    }
+    #myCarousel a.carousel-control-prev {
+        left: 41%;
+    }
+    #myCarousel a.carousel-control-next {
+        right: 41%;
+    }
+    .border_left {
+        padding-left: 20px;
+    }
+    .newsl {
+        font-size: 12px;
+    }
+    ul.fullink li {
+        padding: 0px 5px;
+    }
+    ul.fullink li a {
+        font-size: 16px;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+    .header {
+        padding: 31px 15px;
+        box-shadow: 0 0 10px rgb(240, 57, 15);
+        margin-bottom: 11px;
+    }
+    .board {
+        max-width: inherit;
+    }
+    .slider_main {
+        padding-top: 26%;
+    }
+    .banner_img {
+        padding-right: 0px;
+    }
+    #carouselExampleIndicators .carousel-control-prev {
+        left: 0%;
+    }
+    #carouselExampleIndicators .carousel-control-next {
+        left: 13%;
+    }
+    .shop_img {
+        padding-left: 0;
+    }
+    .about .titlepage {
+        max-width: inherit;
+    }
+    .about_img {
+        margin-top: 30px;
+    }
+    .d_grid {
+        display: grid;
+    }
+    .order_1_mobile {
+        order: -1;
+    }
+    .testimonial {
+        padding: 90px 0 10px 0;
+    }
+    .test_box,
+    .white_bg {
+        margin-bottom: 80px !important;
+    }
+    #myCarousel a.carousel-control-next,
+    #myCarousel a.carousel-control-prev {
+        top: 98%;
+    }
+    #myCarousel a.carousel-control-prev {
+        left: 39%;
+    }
+    #myCarousel a.carousel-control-next {
+        right: 39%;
+    }
+    .border_left {
+        border-left: inherit;
+        padding-left: 0px;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+    }
+    .navigation .navbar-collapse {
+        background: #2b2b2b;
+        padding: 20px;
+        margin-top: 29px;
+        position: absolute;
+        width: 100%;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: #fff;
+        text-align: center;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        border: inherit;
+        float: right;
+        padding: 0;
+        width: 100%;
+        outline: inherit;
+        margin-top: -37px;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+        width: 48px;
+        float: right;
+    }
+    .d_none {
+        display: none;
+    }
+}
+
+@media (max-width: 575px) {
+    .header {
+        padding: 27px 5px;
+        box-shadow: 0 0 10px rgb(240, 57, 15);
+        margin-bottom: 11px;
+    }
+    .board {
+        max-width: inherit;
+    }
+    .slider_main {
+        padding-top: 24%;
+    }
+    .relative h3 {
+        line-height: 80px;
+        font-size: 60px;
+    }
+    .banner_img {
+        padding-right: 0px;
+        margin-top: 20px;
+    }
+    #carouselExampleIndicators .carousel-control-prev {
+        left: 0%;
+    }
+    #carouselExampleIndicators .carousel-control-next {
+        left: 23%;
+    }
+    .carousel-inner {
+        padding-top: 80px;
+    }
+    .logo {
+        float: left;
+    }
+    .about_img {
+        margin-top: 30px;
+    }
+    .about_img figure img {
+        margin-bottom: -4px;
+    }
+    .titlepage h2 {
+        line-height: 57px;
+        font-size: 38px;
+    }
+    .skating {
+        padding: 90px 0px 90px 0px;
+    }
+    .shop_img {
+        padding-left: 0;
+    }
+    .d_grid {
+        display: grid;
+    }
+    .order_1_mobile {
+        order: -1;
+    }
+    .copyright p {
+        font-size: 17px;
+    }
+    .border_left {
+        border-left: inherit;
+        padding-left: 0px;
+    }
+    .testimonial .titlepage {
+        padding-bottom: [0;
+        ]
+    }
+    .testimonial {
+        padding: 90px 0 10px 0;
+    }
+    .test_box,
+    .white_bg {
+        margin-bottom: 80px !important;
+    }
+    #myCarousel a.carousel-control-next,
+    #myCarousel a.carousel-control-prev {
+        top: 98%;
+    }
+    #myCarousel a.carousel-control-prev {
+        left: 25%;
+    }
+    #myCarousel a.carousel-control-next {
+        right: 24%;
+    }
+    .white_bg {
+        margin: 0;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+    ul.conta {
+        margin-bottom: 10px;
+    }
+    ul.fullink li {
+        padding: 0px 25px;
+    }
+    .subsci_btn {
+        margin-bottom: 30px;
+        float: inherit;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+        margin-top: -40px;
+    }
+    .navigation .navbar-collapse {
+        background: #2b2b2b;
+        padding: 20px;
+        margin-top: 65px;
+        position: absolute;
+        width: 100%;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: #fff;
+        text-align: center;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        float: right;
+        border: inherit;
+        margin-top: 1px;
+        padding: 0;
+        outline: inherit;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+        width: 48px;
+    }
+    .d_none {
+        display: none;
+    }
+}
+/* Flash Soccer Camps */
+body {background:#f3f5f0;color:#253c43;}
+.header {position:relative;height:auto;min-height:98px;background:#f3f5f0;padding:16px 24px;box-shadow:0 1px 4px rgba(23,54,75,.15);}
+.logo a {display:flex;align-items:center;gap:10px;}
+.logo img {width:58px;height:58px;object-fit:cover;border-radius:50%;}
+.logo span {font-size:18px;line-height:1.25;font-weight:700;color:#17364b;}
+.navigation.navbar-dark .navbar-nav .nav-link {font-size:14px;padding:12px 13px;}
+.navigation .dropdown {display:flex;align-items:center;}
+.navigation .coaches-link {padding-right:3px !important;}
+.coaches-toggle {border:0;background:transparent;color:#17364b;padding:10px 7px;cursor:pointer;}
+.dropdown-menu {background:#f3f5f0;}
+.dropdown-item:focus,.dropdown-item:hover {background:#216653;color:#fff;}
+.navigation .navbar-toggler {background:#17364b;}
+.navigation.navbar-dark .navbar-toggler-icon {width:24px;height:20px;background-image:linear-gradient(to bottom,#fff 0,#fff 2px,transparent 2px,transparent 9px,#fff 9px,#fff 11px,transparent 11px,transparent 18px,#fff 18px,#fff 20px);background-size:24px 20px;}
+a:focus-visible,button:focus-visible {outline:3px solid #b58b20 !important;outline-offset:3px;}
+.full_bg {background:#f3f5f0;}
+.slider_main {padding-top:35px;padding-bottom:100px;}
+.board h1 {font-size:65px;line-height:1.15;font-weight:700;color:#17364b;margin-bottom:30px;}
+.banner_img img {width:100%;max-height:550px;object-fit:contain;}
+.about {background:#17364b;padding:45px 0;}
+.about:nth-child(even) {background:#216653;}
+.titlepage h1 {font-size:38px;font-weight:700;line-height:1.2;margin-bottom:20px;}
+.about .titlepage h1,.about .titlepage h2,.about .titlepage li,.about .titlepage a {color:#fff;}
+.about .titlepage p {padding-top:0;margin:0 0 18px;line-height:1.75;}
+.about .titlepage h2 {font-size:25px;margin:24px 0 15px;}
+.about .titlepage {max-width:none;padding:0;}
+.about_img img {max-height:520px;object-fit:contain;}
+.content-list {list-style:disc;padding-left:24px;margin:16px 0;}
+.content-list li {list-style:disc;padding-left:4px;margin-bottom:10px;line-height:1.7;font-size:16px;}
+.about .titlepage a.read_more {background:#f3f5f0;color:#17364b;}
+.coaches-page {padding:25px 0 30px;}
+.coaches-page .titlepage {padding-bottom:18px;}
+.coaches-page .titlepage p {font-size:14px;line-height:1.6;}
+.coach-card {margin-bottom:16px;}
+.coach-card img {height:165px;width:165px;object-fit:cover;}
+.coach-card h2 {font-size:19px;font-weight:600;margin-top:7px;}
+.coach-card p {font-size:14px;}
+.coach-profile .about_img img {max-height:600px;}
+.schedule-page {padding:40px 0 65px;}
+.camp-schedule {width:100%;border-collapse:collapse;background:#fff;font-size:16px;}
+.camp-schedule caption {caption-side:top;color:#17364b;font-weight:700;font-size:24px;padding:15px 0;text-transform:uppercase;}
+.camp-schedule th,.camp-schedule td {border:1px solid #9badad;padding:20px 14px;text-align:left;vertical-align:top;}
+.camp-schedule thead {background:#216653;color:#fff;}
+.camp-schedule tbody th {font-weight:400;}
+.camp-schedule td:nth-child(3),.camp-schedule td:last-child {white-space:nowrap;}
+.testimonial {background:#17364b;margin-top:0;padding:60px 0 120px;}
+.test_box {background:#216653;}
+.test_box.white_bg {background:#f3f5f0;}
+.test_box span img,.white_bg span img {width:100%;height:100%;border-radius:50%;object-fit:cover;padding:0;}
+.test_box span {overflow:hidden;}
+.footer {background:#f3f5f0;padding-top:45px;}
+.footer .conta a {overflow-wrap:anywhere;}
+.footer .border_left {border-color:#216653;}
+.footer .infoma h3 {color:#17364b;}
+.copyright {background:#17364b;}
+.contact {padding:40px 0 60px;}
+.map-responsive iframe {border:0;width:100%;height:450px;}
+.map-address,.form-note {margin-top:18px;}
+.main_form .send_btn {background:#216653;}
+.main_form .contactus,.main_form .textarea,.main_form .custom-select {border-color:#9badad;}
+#request *::placeholder {color:#253c43;}
+#myCarousel a.carousel-control-prev {left:calc(50% - 85px);}
+#myCarousel a.carousel-control-next {right:calc(50% - 85px);}
+@media (min-width:768px) and (max-width:1100px) {
+ .navigation.navbar-dark .navbar-nav .nav-link {font-size:12px;padding:10px 7px;}
+ .header {padding:12px 8px;}
+ .logo span {font-size:15px;}
+ .board h1 {font-size:45px;}
+}
+@media (max-width:767px) {
+ .header {padding:12px 15px;}
+ .logo_section {text-align:left !important;}
+ .navigation.navbar {float:none;justify-content:flex-end;margin-top:-45px;min-height:60px;}
+ .navigation .navbar-collapse {top:100%;left:0;margin-top:12px;background:#f3f5f0;}
+ .navigation.navbar-dark .navbar-nav .nav-link {color:#17364b;}
+ .navigation .navbar-nav .nav-item {display:block;}
+ .navigation .dropdown-menu {position:static;float:none;}
+ .navigation .coaches-link {display:inline-block;}
+ .slider_main {padding-top:25px;padding-bottom:110px;}
+ .board h1 {font-size:40px;}
+ .banner_img img {max-height:350px;}
+ .about {padding:35px 15px;}
+ .about_img {margin:15px 0;}
+ .titlepage h1 {font-size:30px;}
+ .coaches-page {padding:25px 10px;}
+ .coach-card {margin-bottom:25px;}
+ .camp-schedule {font-size:13px;min-width:610px;}
+ .camp-schedule th,.camp-schedule td {padding:12px 10px;}
+ .testimonial {padding-bottom:135px;}
+ #myCarousel a.carousel-control-prev {left:calc(50% - 78px);}
+ #myCarousel a.carousel-control-next {right:calc(50% - 78px);}
+ .footer .border_left {border-left:0;}
+ .map-responsive iframe {height:350px;}
+}
